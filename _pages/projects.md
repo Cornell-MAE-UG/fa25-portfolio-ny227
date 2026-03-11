@@ -1,6 +1,6 @@
 ---
 layout: default
-title: <Your Name> - Portfolio
+title: Nuo Xiang Yan - Portfolio
 permalink: /projects/
 ---
 
