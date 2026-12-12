@@ -2,7 +2,6 @@
 layout: project
 title: MAE 4300 Final Essay
 description: Assignment
-image: /assets/images/heat-transfer.png
 ---
 
 It's very easy to say that the case of the Boeing 737 Max would have gone much, much differently had just one of many things had happened: if the FAA had requested further confirmation about the MCAS system, if any of the multiple concerns people had over the potential for catastrophic failure had been taken to heart, or if simply, the system had been better designed to allow pilots to take over safely in the case of an emergency. But the hard truth at the center of it is simply that safety for the passengers or pilots had never truly been Boeing's top priority when it came to designng the 737 Max. If anything, it had been the child born out of wedlock from budget constraints, ill fitting upgrades to the hardware, and the need for accessibility. Even if things had gone perfectly normal and mistakes were rectified before release, it was still the kind of circumstance that breeds catastrophic failures like these. There is plenty that Boeing's executives are to blame for the outcome, but to an extent, everyone involved did what they believed was reasonable, and that's what makes it the hardest to untangle where these threads begin.
