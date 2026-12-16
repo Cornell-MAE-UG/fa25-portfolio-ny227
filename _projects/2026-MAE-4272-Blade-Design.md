@@ -2,7 +2,6 @@
 layout: project
 title: MAE 4272 Blade Design Project
 description: Assignment
-image: /assets/images/heat-transfer.png
 ---
 
 ## MAE 4272 - Wind Turbine Blade Design and Testing
